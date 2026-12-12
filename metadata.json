@@ -1,0 +1,6 @@
+{
+  "name": "هم‌گام | گیمیفیکیشن شخصیت و مهارت‌های نرم",
+  "description": "اپلیکیشن تعاملی و گیمیفای‌شده ارزیابی شخصیت، آموزش زمان‌بندی‌شده مهارت‌های نرم و ارزیابی مجدد پیشرفت به زبان فارسی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
